@@ -75,7 +75,7 @@ namespace Tarefa03
             Console.Write("Digite o quanto você deseja sacar (Saldo atual R$1000): ");
             saldo = double.Parse(Console.ReadLine());
 
-            if (saldo > 1000)
+            if (saldo > dinheiro)
             {
                 Console.WriteLine($"Saldo indisponivel para o saque, você tentou sacar R${saldo}"); 
             }
@@ -105,7 +105,7 @@ namespace Tarefa03
             }
             else
             {
-                Console.WriteLine("Valor inválido, digite novamente!");
+                Console.WriteLine($"{valor1} e {valor2} ambos são iguais");
             }
             Console.ReadKey();
         }
